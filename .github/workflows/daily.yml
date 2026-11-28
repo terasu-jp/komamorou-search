@@ -61,7 +61,8 @@ jobs:
       - uses: actions/configure-pages@v5
         id: pages
       - name: サイトを生成
-        run: python build.py --base-url "${{ steps.pages.outputs.base_url }}"
+        # 独自ドメインの HTTPS 有効化前は http:// が返るため、https に揃える
+        run: python build.py --base-url "$(echo '${{ steps.pages.outputs.base_url }}' | sed 's#^http://#https://#')"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

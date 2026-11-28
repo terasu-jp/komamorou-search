@@ -12,6 +12,7 @@ import datetime as dt
 import html
 import json
 import os
+import re
 import shutil
 from pathlib import Path
 from urllib.parse import urlparse
@@ -20,6 +21,10 @@ ROOT = Path(__file__).parent
 DIST = ROOT / "dist"
 JST = dt.timezone(dt.timedelta(hours=9))
 esc = html.escape
+
+
+def strip_tags(s):
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", "", s)).split())
 
 
 def load(name):
@@ -103,9 +108,14 @@ class Site:
         full_title = title if is_home else f"{title}｜{cfg['site_name']}"
         canonical = self.base_url + path
         robots = "" if index else '<meta name="robots" content="noindex,follow">\n'
+        verify = "".join(f'<meta name="google-site-verification" content="{esc(v)}">\n'
+                         for v in cfg.get("google_site_verification", []))
+        verify += "".join(f'<meta name="msvalidate.01" content="{esc(v)}">\n'
+                          for v in cfg.get("bing_site_verification", []))
         nav = "".join(f'<a href="{self.url(p)}">{esc(n)}</a>' for n, p in [
             ("都道府県から探す", "/area/"), ("こまもろうマークとは", "/about-mark/"),
-            ("確かめ方", "/how-to-check/"), ("対象の習い事", "/taisho/"), ("最新状況", "/status/")])
+            ("確かめ方", "/how-to-check/"), ("対象の習い事", "/taisho/"), ("よくある質問", "/faq/"),
+            ("最新状況", "/status/")])
         checked = self.last_checked()
         checked_html = f"公式ページの最終確認：{jdate(checked)}（自動）｜" if checked else ""
         out = f"""<!doctype html>
@@ -122,7 +132,13 @@ class Site:
 <meta property="og:url" content="{esc(canonical)}">
 <meta property="og:site_name" content="{esc(cfg['site_name'])}">
 <meta property="og:locale" content="ja_JP">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{self.base_url}/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+{verify}<link rel="icon" href="{self.url('/favicon.svg')}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{self.url('/apple-touch-icon.png')}">
+<meta name="theme-color" content="#0f6b5c">
 <link rel="stylesheet" href="{self.url('/style.css')}">
 </head>
 <body>
@@ -283,7 +299,7 @@ if(p)location.href="{self.base}/area/"+p+"/"+(g?g+"/":"");}});
         ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": cfg["site_name"],
                          "url": self.base_url + "/", "inLanguage": "ja"}, ensure_ascii=False)
         body += f'<script type="application/ld+json">{ld}</script>'
-        self.page("/", f"{cfg['site_name']}｜こども家庭庁の認定事業者を地域×ジャンルで",
+        self.page("/", f"{cfg['site_name']}｜日本版DBSの認定を受けた教室を地域×ジャンルで",
                   "こども性暴力防止法（日本版DBS）の認定を受けた塾・習い事・学童を、都道府県とジャンルで探せる保護者向けサイトです。こまもろうマークの意味や認定の確かめ方、最新状況もまとめています。",
                   body, is_home=True)
 
@@ -296,13 +312,24 @@ if(p)location.href="{self.base}/area/"+p+"/"+(g?g+"/":"");}});
             checked = jdate(self.cfg["facts_checked_on"])
             meta = f'<p class="meta">内容の確認日：{checked}</p>' if a["order"] < 9 else ""
             extra = self.guide_links() if a["order"] < 9 else ""
-            ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": a["title"],
-                             "inLanguage": "ja", "dateModified": self.cfg["facts_checked_on"],
-                             "author": {"@type": "Organization", "name": self.cfg["operator"]}}, ensure_ascii=False)
+            lds = [{"@context": "https://schema.org", "@type": "Article", "headline": a["title"],
+                    "description": a["description"], "inLanguage": "ja",
+                    "datePublished": a.get("published", self.cfg["facts_checked_on"]),
+                    "dateModified": max(a.get("published", ""), self.cfg["facts_checked_on"]),
+                    "image": f"{self.base_url}/og.png",
+                    "mainEntityOfPage": f'{self.base_url}/{a["slug"]}/',
+                    "author": {"@type": "Organization", "name": self.cfg["operator"]},
+                    "publisher": {"@type": "Organization", "name": self.cfg["operator"]}}]
+            if a.get("faq") == "yes":
+                qa = re.findall(r"<summary>(.*?)</summary>\s*(.*?)</details>", body, re.S)
+                lds.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    {"@type": "Question", "name": strip_tags(q),
+                     "acceptedAnswer": {"@type": "Answer", "text": strip_tags(ans)}} for q, ans in qa]})
+            ld = "</script><script type=\"application/ld+json\">".join(json.dumps(x, ensure_ascii=False) for x in lds)
             self.page(f'/{a["slug"]}/', a["title"], a["description"],
                       f'<article><h1>{esc(a["title"])}</h1>{meta}{body}{extra}</article>'
                       f'<script type="application/ld+json">{ld}</script>',
-                      crumbs=[(a["nav"], f'/{a["slug"]}/')], lastmod=self.cfg["facts_checked_on"])
+                      crumbs=[(a["nav"], f'/{a["slug"]}/')], lastmod=max(a.get("published", ""), self.cfg["facts_checked_on"]))
 
     def build_status(self):
         tl = sorted(self.timeline, key=lambda t: t["date"], reverse=True)

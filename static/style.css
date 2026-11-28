@@ -63,3 +63,7 @@ time{display:inline-block;font-size:.84rem;color:var(--muted);margin-right:.8em;
 .site-footer{border-top:1px solid var(--line);background:var(--card);padding:20px 0 28px;font-size:.8rem;color:var(--muted)}
 .site-footer p{margin:.5em 0}
 [aria-current] .n{color:inherit}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:10px 0}
+summary{font-weight:700;cursor:pointer;line-height:1.6}
+summary::before{content:"Q. ";color:var(--accent)}
+details p{margin:.5em 0 .2em}

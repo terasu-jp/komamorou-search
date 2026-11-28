@@ -1,0 +1,84 @@
+name: 毎日の確認と公開
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # 毎日 06:17（日本時間）
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: テスト
+        run: python -m unittest discover -s tests -v
+
+      - name: 公式ページの更新を確認
+        if: github.event_name != 'push'
+        run: python scripts/watch.py
+
+      - name: 認定事業者一覧の取り込み（URL が設定されているときだけ）
+        id: import
+        continue-on-error: true
+        run: |
+          if python -c "import json,sys; sys.exit(0 if json.load(open('data/sources.json')).get('list_urls') else 1)"; then
+            pip install -q pdfplumber openpyxl
+            python scripts/import_list.py --from-config
+          else
+            echo "一覧の URL は未設定です。"
+          fi
+
+      - name: データの変更を保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -m "毎日の自動確認 $(TZ=Asia/Tokyo date +%F)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: サイトを生成
+        run: python build.py --base-url "${{ steps.pages.outputs.base_url }}"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+        id: deploy
+
+      - name: 更新があれば Issue で知らせる
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f out/issue.md ]; then
+            gh issue create --title "$(cat out/issue_title.txt)" --body-file out/issue.md
+          fi
+          if [ -f out/import_problem.md ]; then
+            title="一覧の取り込みに失敗しました"
+            if [ -z "$(gh issue list --state open --search "in:title $title" --json number --jq '.[].number')" ]; then
+              gh issue create --title "$title" --body-file out/import_problem.md
+            fi
+          fi

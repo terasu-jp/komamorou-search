@@ -1,0 +1,5 @@
+{
+ "_comment": "認定事業者一覧が公表されたら list_urls に URL を入れる（複数可）。CSV / Excel / HTML の表 / PDF に対応。",
+ "list_urls": [],
+ "list_page_url": null
+}

@@ -1,0 +1,22 @@
+[
+ {
+  "id": "cfa-top",
+  "name": "こども家庭庁「こども性暴力防止法」総合ページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou"
+ },
+ {
+  "id": "cfa-system",
+  "name": "こども家庭庁「こまもろうシステム」のページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system"
+ },
+ {
+  "id": "navi-top",
+  "name": "特設サイト「こまもろうナビ」トップ",
+  "url": "https://comamorou-kouhou.cfa.go.jp/"
+ },
+ {
+  "id": "navi-family",
+  "name": "特設サイト「こまもろうナビ」保護者向けページ",
+  "url": "https://comamorou-kouhou.cfa.go.jp/family/"
+ }
+]

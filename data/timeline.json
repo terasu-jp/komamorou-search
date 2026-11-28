@@ -1,0 +1,31 @@
+[
+ {
+  "date": "2026-12-25",
+  "label": "予定",
+  "title": "こども性暴力防止法が施行される予定です",
+  "body": "施行日は変わらないと発表されています。本来は、この日から民間事業者の認定申請が始まる予定でした。",
+  "source": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system"
+ },
+ {
+  "date": "2026-12-01",
+  "label": "予定",
+  "date_text": "2026年12月初め（目途）",
+  "title": "システムを使わない代わりの手続きが示される見込みです",
+  "body": "こども家庭庁は、代わりの方法を「12月初めを目途」に取りまとめるとしています。認定申請の受付方法と時期は、まだ示されていません。",
+  "source": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system"
+ },
+ {
+  "date": "2026-11-20",
+  "label": "発表",
+  "title": "こども家庭庁が事務連絡を出しました",
+  "body": "施行日は12月25日のままです。犯罪事実確認はシステム以外の方法での申請を検討し、認定申請などほかの手続きも急ぎ検討中とされています。システムがいつ動くかは「具体的な時期をお示しすることは困難」とされています。",
+  "source": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system"
+ },
+ {
+  "date": "2026-11-18",
+  "label": "発表",
+  "title": "「こまもろうシステム」を当面使わないと発表されました",
+  "body": "大臣会見で、手続き用の「こまもろうシステム」に深刻な脆弱性が多数見つかったため、当面システムでの運用を行わないと発表されました。",
+  "source": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system"
+ }
+]

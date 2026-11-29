@@ -39,7 +39,7 @@ python scripts/import_list.py --dry-run tests/fixtures/sample.csv
 
 ## ファイル
 
-- `site.config.json` サイト名、運営者名、問い合わせ先 URL、既定の公開 URL、Search Console などの確認コード（`google_site_verification` / `bing_site_verification`）
+- `site.config.json` サイト名、運営者名、問い合わせ先 URL、既定の公開 URL、Search Console などの確認コード（`google_site_verification` / `bing_site_verification`）、Google アナリティクスの測定 ID（`ga4_measurement_id`）
 - `content/*.html` 解説記事（先頭の `key: value` がタイトルなど）
 - `data/timeline.json` 最新状況ページの年表（手で書く）
 - `data/detected_updates.json` 自動検知した更新の記録（自動）

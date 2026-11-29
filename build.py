@@ -78,6 +78,25 @@ class Site:
     def url(self, path):
         return f"{self.base}{path}"
 
+    def analytics_tag(self):
+        gid = self.cfg.get("ga4_measurement_id", "")
+        if not re.fullmatch(r"G-[A-Z0-9]+", gid or ""):
+            return ""
+        return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>\n'
+                "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+                f"gtag('js',new Date());gtag('config','{gid}');</script>\n")
+
+    def analytics_note(self):
+        if not self.analytics_tag():
+            return ""
+        return ('<h2>アクセス解析について</h2>'
+                '<p>当サイトは、利用状況を把握してサイトを改善するために、Google アナリティクスを利用しています。'
+                'Google アナリティクスは Cookie を使って、閲覧したページ、利用環境などの情報を Google に送信します。'
+                'この情報に、氏名など個人を特定する情報は含まれません。'
+                '収集を望まない場合は、Google が提供する'
+                '<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" rel="noopener">オプトアウト アドオン</a>で無効にできます。'
+                'データの扱いは<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener">Google のポリシー</a>をご覧ください。</p>')
+
     def last_checked(self):
         times = [t.get("last_checked") for t in self.state.values() if isinstance(t, dict) and t.get("last_checked")]
         return max(times)[:10] if times else None
@@ -140,7 +159,7 @@ class Site:
 <link rel="apple-touch-icon" href="{self.url('/apple-touch-icon.png')}">
 <meta name="theme-color" content="#0f6b5c">
 <link rel="stylesheet" href="{self.url('/style.css')}">
-</head>
+{self.analytics_tag()}</head>
 <body>
 <a class="skip" href="#main">本文へ</a>
 <header class="site-header">
@@ -308,7 +327,7 @@ if(p)location.href="{self.base}/area/"+p+"/"+(g?g+"/":"");}});
                    if self.cfg.get("contact_url") else "")
         for a in self.articles:
             body = (a["body"].replace("{{base}}", self.base)
-                    .replace("{{operator}}", esc(self.cfg["operator"])).replace("{{contact}}", contact))
+                    .replace("{{operator}}", esc(self.cfg["operator"])).replace("{{contact}}", contact).replace("{{analytics}}", self.analytics_note()))
             checked = jdate(self.cfg["facts_checked_on"])
             meta = f'<p class="meta">内容の確認日：{checked}</p>' if a["order"] < 9 else ""
             extra = self.guide_links() if a["order"] < 9 else ""

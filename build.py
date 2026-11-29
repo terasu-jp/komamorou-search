@@ -80,7 +80,12 @@ class Site:
 
     def analytics_tag(self):
         gid = self.cfg.get("ga4_measurement_id", "")
-        if not re.fullmatch(r"G-[A-Z0-9]+", gid or ""):
+        if re.fullmatch(r"GTM-[A-Z0-9]+", gid or ""):
+            # Google が発行する新しい形式の Google タグ（発行されたコードのまま）
+            return (f'<script async src="https://www.googletagmanager.com/gtm.js?id={gid}"></script>\n'
+                    "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+                    "gtag('js',new Date());</script>\n")
+        if not re.fullmatch(r"(G|GT|AW)-[A-Z0-9]+", gid or ""):
             return ""
         return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>\n'
                 "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"

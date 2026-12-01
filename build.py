@@ -321,10 +321,10 @@ if(p)location.href="{self.base}/area/"+p+"/"+(g?g+"/":"");}});
 </section>
 """
         ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": cfg["site_name"],
-                         "alternateName": [cfg["site_headline"], cfg["site_former_name"]],
+                         "alternateName": [cfg["site_headline"]] + list(cfg["site_former_name"]),
                          "url": self.base_url + "/", "inLanguage": "ja"}, ensure_ascii=False)
         body += f'<script type="application/ld+json">{ld}</script>'
-        self.page("/", f"{cfg['site_headline']}｜{cfg['site_name']}",
+        self.page("/", cfg["site_home_title"],
                   "こまもろうマーク（日本版DBSの認定）を受けた塾・習い事・学童を、都道府県とジャンルで探せる保護者向けの検索サイトです。マークの意味、認定の確かめ方、最新状況もまとめています。民間運営。",
                   body, is_home=True)
 

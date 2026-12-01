@@ -1,5 +1,5 @@
 {
- "site_name": "こまもろう検索",
+ "site_name": "こまもろうマーク検索",
  "site_tagline": "こまもろうマーク（こども家庭庁の認定）のある塾・習い事を、地域とジャンルで探せる民間運営のサイト",
  "operator": "terasu",
  "contact_url": "",
@@ -12,5 +12,9 @@
  "bing_site_verification": [],
  "ga4_measurement_id": "GTM-5PDZ2RQS",
  "site_headline": "こまもろうマークの塾・習い事検索",
- "site_former_name": "こまもろう認定の塾・習い事検索"
+ "site_former_name": [
+  "こまもろう検索",
+  "こまもろう認定の塾・習い事検索"
+ ],
+ "site_home_title": "こまもろうマーク検索｜認定のある塾・習い事を地域とジャンルで探す"
 }

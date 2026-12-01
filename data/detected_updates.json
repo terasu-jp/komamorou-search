@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "detected_at": "2026-12-01T18:58:39+09:00",
+  "target": "cfa-top",
+  "name": "こども家庭庁「こども性暴力防止法」総合ページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/preparation",
+    "text": "こども性暴力防止法の施行に向けた準備状況に関する調査について"
+   }
+  ],
+  "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-01T18:58:39+09:00",
+  "target": "cfa-system",
+  "name": "こども家庭庁「こまもろうシステム」のページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/b221165a/20261201_policies_child-safety_efforts_koseibouhou_system_03.pdf",
+    "text": "こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策（骨子）（令和8年12月1日 閣議後会見公表資料）（PDF／1MB）"
+   }
+  ],
+  "list_candidates": []
+ }
+]

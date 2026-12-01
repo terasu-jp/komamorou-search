@@ -170,7 +170,6 @@ class Site:
 <header class="site-header">
 <div class="wrap">
 <a class="brand" href="{self.url('/')}">{esc(cfg['site_name'])}</a>
-<span class="unofficial">民間運営・非公式</span>
 <nav class="gnav" aria-label="メインメニュー">{nav}</nav>
 </div>
 </header>

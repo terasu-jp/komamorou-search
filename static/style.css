@@ -8,7 +8,6 @@ a{color:var(--accent);text-underline-offset:3px}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--card);padding:8px;z-index:9}
 .site-header{border-bottom:1px solid var(--line);background:var(--card);padding:12px 0 8px}
 .brand{font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none;margin-right:10px}
-.unofficial{font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:2px 8px;white-space:nowrap}
 .gnav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:.88rem}
 .gnav a{text-decoration:none}
 main.wrap{padding-top:20px;padding-bottom:48px;min-height:60vh}

@@ -1,18 +1,40 @@
 [
  {
+  "date": "2028-04-01",
+  "label": "予定",
+  "date_text": "2028年4月ごろ（目途）",
+  "title": "一般の塾・習い事の認定申請の受付が始まる見込みです",
+  "body": "特別な事情がない事業者の認定申請は、国の新しいシステムで犯罪事実確認の申請ができるようになる時期を目途に、受付を始めるとされています。資料では、例として令和10年4月（2028年4月）が挙げられています。さらに早められないかは、検討を続けるとされています。",
+  "source": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/b221165a/20261201_policies_child-safety_efforts_koseibouhou_system_03.pdf"
+ },
+ {
   "date": "2026-12-25",
   "label": "予定",
   "title": "こども性暴力防止法が施行される予定です",
-  "body": "施行日は変わらないと発表されています。本来は、この日から民間事業者の認定申請が始まる予定でした。",
-  "source": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system"
+  "body": "施行日は変わりません。当面は、システムを使わず紙などで運用するとされています。認定申請は、自治体から事業を受ける条件として認定が必要な場合など、特別な事情があるときに限って個別に受け付けるとされています。",
+  "source": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/b221165a/20261201_policies_child-safety_efforts_koseibouhou_system_03.pdf"
+ },
+ {
+  "date": "2026-12-21",
+  "label": "予定",
+  "date_text": "2026年12月下旬",
+  "title": "自治体などに向けた説明会が開かれる予定です",
+  "body": "従事者の犯罪事実確認について、当面の事務の流れがこの説明会で示されるとされています。",
+  "source": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/b221165a/20261201_policies_child-safety_efforts_koseibouhou_system_03.pdf"
+ },
+ {
+  "date": "2026-12-10",
+  "label": "予定",
+  "title": "こども性暴力防止法施行準備検討会が開かれる予定です",
+  "body": "12月1日の資料に、この検討会の開催予定が示されています。",
+  "source": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/b221165a/20261201_policies_child-safety_efforts_koseibouhou_system_03.pdf"
  },
  {
   "date": "2026-12-01",
-  "label": "予定",
-  "date_text": "2026年12月初め（目途）",
-  "title": "システムを使わない代わりの手続きが示される見込みです",
-  "body": "こども家庭庁は、代わりの方法を「12月初めを目途」に取りまとめるとしています。認定申請の受付方法と時期は、まだ示されていません。",
-  "source": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system"
+  "label": "発表",
+  "title": "システムを使わないあいだの進め方（代替方策の骨子）が公表されました",
+  "body": "国は新しいシステムを作り直し、犯罪事実確認の申請機能を先に、令和10年度（2028年度）初めに動かすことを目指すとしています。認定申請は、当面は特別な事情がある場合に限って個別に対応し、それ以外は新しいシステムが動き出す時期を目途に受付を始めるとされました。申請から認定までの期間は、もとの1〜2か月より長くなるとされています。",
+  "source": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/b221165a/20261201_policies_child-safety_efforts_koseibouhou_system_03.pdf"
  },
  {
   "date": "2026-11-20",

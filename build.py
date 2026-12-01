@@ -288,7 +288,7 @@ class Site:
             f'<span>{esc(a["description"])}</span></a>' for a in self.articles if a["order"] < 9)
         body = f"""
 <section class="hero">
-<h1>{esc(cfg['site_name'])}</h1>
+<h1>{esc(cfg['site_headline'])}</h1>
 <p>{esc(cfg['site_tagline'])}です。</p>
 </section>
 {self.status_banner()}
@@ -321,10 +321,11 @@ if(p)location.href="{self.base}/area/"+p+"/"+(g?g+"/":"");}});
 </section>
 """
         ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": cfg["site_name"],
+                         "alternateName": [cfg["site_headline"], cfg["site_former_name"]],
                          "url": self.base_url + "/", "inLanguage": "ja"}, ensure_ascii=False)
         body += f'<script type="application/ld+json">{ld}</script>'
-        self.page("/", f"{cfg['site_name']}｜日本版DBSの認定を受けた教室を地域×ジャンルで",
-                  "こども性暴力防止法（日本版DBS）の認定を受けた塾・習い事・学童を、都道府県とジャンルで探せる保護者向けサイトです。こまもろうマークの意味や認定の確かめ方、最新状況もまとめています。",
+        self.page("/", f"{cfg['site_headline']}｜{cfg['site_name']}",
+                  "こまもろうマーク（日本版DBSの認定）を受けた塾・習い事・学童を、都道府県とジャンルで探せる保護者向けの検索サイトです。マークの意味、認定の確かめ方、最新状況もまとめています。民間運営。",
                   body, is_home=True)
 
     def build_articles(self):
@@ -416,7 +417,8 @@ if(p)location.href="{self.base}/area/"+p+"/"+(g?g+"/":"");}});
             items = self.by_pref.get(p["slug"], [])
             listing = self.business_cards(items) if items else self.waiting_box(f'{p["name"]}の認定事業所')
             count = f'<p>{p["name"]}の認定事業所：<strong>{len(items):,}件</strong></p>' if self.has_data else ""
-            body = f"""<h1>{esc(p["name"])}のこまもろう認定の塾・習い事</h1>
+            ichiran = "一覧" if items else ""
+            body = f"""<h1>{esc(p["name"])}のこまもろうマーク認定の塾・習い事{ichiran}</h1>
 <p class="lead">{esc(p["name"])}で、こども家庭庁の認定（こども性暴力防止法にもとづく認定）を受けた塾・習い事・学童などを掲載するページです。</p>
 {count}
 <h2>ジャンルでしぼり込む</h2>
@@ -427,7 +429,7 @@ if(p)location.href="{self.base}/area/"+p+"/"+(g?g+"/":"");}});
 <h2>一覧が出るまでに、いま確かめられること</h2>
 <p>通っている教室や検討中の教室には、認定を申請する予定があるか、先生の採用時にどんな確認をしているかを直接たずねることができます。<a href="{self.url('/how-to-check/')}">質問の例はこちら</a>をご覧ください。</p>
 {self.guide_links()}"""
-            self.page(f'/area/{p["slug"]}/', f'{p["name"]}のこまもろう認定の塾・習い事',
+            self.page(f'/area/{p["slug"]}/', f'{p["name"]}のこまもろうマーク認定の塾・習い事{ichiran}',
                       f'{p["name"]}で、こども家庭庁の認定（こまもろう認定・日本版DBS）を受けた塾・習い事・学童を探せます。ジャンル別のしぼり込みと、認定の確かめ方も案内します。',
                       body, crumbs=[("都道府県から探す", "/area/"), (p["name"], f'/area/{p["slug"]}/')])
 
@@ -436,7 +438,7 @@ if(p)location.href="{self.base}/area/"+p+"/"+(g?g+"/":"");}});
                 what = f'{p["name"]}の{g["name"]}'
                 listing = self.business_cards(items) if items else self.waiting_box(f'{what}の認定事業所')
                 count = f'<p>掲載：<strong>{len(items):,}件</strong></p>' if self.has_data else ""
-                body = f"""<h1>{esc(what)}｜こまもろう認定</h1>
+                body = f"""<h1>{esc(what)}｜こまもろうマーク認定{"一覧" if items else ""}</h1>
 <p class="lead">{esc(p["name"])}で、こども家庭庁の認定を受けた「{esc(g["name"])}」を掲載するページです。</p>
 {count}
 {listing}
@@ -448,7 +450,7 @@ if(p)location.href="{self.base}/area/"+p+"/"+(g?g+"/":"");}});
 <p><a href="{self.url(f'/genre/{g["slug"]}/')}">「{esc(g["name"])}」をほかの都道府県で探す</a></p>
 {self.guide_links()}"""
                 index = bool(items) or self.cfg.get("index_empty_combo_pages", False)
-                self.page(f'/area/{p["slug"]}/{g["slug"]}/', f'{what}｜こまもろう認定',
+                self.page(f'/area/{p["slug"]}/{g["slug"]}/', f'{what}｜こまもろうマーク認定{"一覧" if items else ""}',
                           f'{what}で、こども家庭庁の認定（こまもろう認定・日本版DBS）を受けた事業所を探せます。',
                           body, index=index,
                           crumbs=[("都道府県から探す", "/area/"), (p["name"], f'/area/{p["slug"]}/'),
@@ -463,7 +465,7 @@ if(p)location.href="{self.base}/area/"+p+"/"+(g?g+"/":"");}});
                 cond = (f'<h2>認定を受けられる条件</h2><p>習い事（民間教育事業）は、6か月以上の継続、対面での指導、事業者が用意した場所での指導、'
                         f'教える人が3人以上、という条件をすべて満たす場合に認定の対象になります。先生が1人や2人の教室は、認定を申請できません。'
                         f'<a href="{self.url("/taisho/")}">くわしい条件を見る</a></p>')
-            body = f"""<h1>{esc(g["name"])}のこまもろう認定事業所を探す</h1>
+            body = f"""<h1>こまもろうマーク認定の{esc(g["name"])}を探す</h1>
 <p class="lead">こども家庭庁の認定を受けた「{esc(g["name"])}」を、都道府県から探せます。</p>
 {self.status_banner()}
 {count}
@@ -475,7 +477,7 @@ if(p)location.href="{self.base}/area/"+p+"/"+(g?g+"/":"");}});
 <h2>ほかのジャンル</h2>
 {self.genre_links(current=g["slug"])}
 {self.guide_links()}"""
-            self.page(f'/genre/{g["slug"]}/', f'{g["name"]}のこまもろう認定事業所を探す',
+            self.page(f'/genre/{g["slug"]}/', f'こまもろうマーク認定の{g["name"]}を探す',
                       f'こども家庭庁の認定（こまもろう認定・日本版DBS）を受けた{g["name"]}を、都道府県から探せます。{g["examples"]}が対象です。',
                       body, crumbs=[(g["name"], f'/genre/{g["slug"]}/')])
 

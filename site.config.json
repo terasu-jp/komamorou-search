@@ -1,6 +1,6 @@
 {
- "site_name": "こまもろう認定の塾・習い事検索",
- "site_tagline": "こども家庭庁の認定を受けた塾・習い事を、地域とジャンルで探せる保護者向けサイト",
+ "site_name": "こまもろう検索",
+ "site_tagline": "こまもろうマーク（こども家庭庁の認定）のある塾・習い事を、地域とジャンルで探せる民間運営のサイト",
  "operator": "terasu",
  "contact_url": "",
  "default_base_url": "https://komamorou.terasu.jpn.com",
@@ -10,5 +10,7 @@
   "BO8429Rua-oUS9QUjWuZt06pNmlIsasnagCpPkMiPGA"
  ],
  "bing_site_verification": [],
- "ga4_measurement_id": "GTM-5PDZ2RQS"
+ "ga4_measurement_id": "GTM-5PDZ2RQS",
+ "site_headline": "こまもろうマークの塾・習い事検索",
+ "site_former_name": "こまもろう認定の塾・習い事検索"
 }

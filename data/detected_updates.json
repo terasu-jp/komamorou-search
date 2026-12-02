@@ -24,5 +24,39 @@
    }
   ],
   "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-03T01:51:19+09:00",
+  "target": "cfa-top",
+  "name": "こども家庭庁「こども性暴力防止法」総合ページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/1148d1a5/20261201_policies_child-safety_efforts_koseibouhou_122.pdf",
+    "text": "こども性暴力防止法に関するQ&Aの改訂について（周知依頼）（令和8年12月1日 こども家庭庁支援局長通知）（PDF／107KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/45ddedaf/20261201_policies_child-safety_efforts_koseibouhou_123.pdf",
+    "text": "こちらのQ&A（PDF／1.5MB）"
+   }
+  ],
+  "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-03T01:51:19+09:00",
+  "target": "cfa-system",
+  "name": "こども家庭庁「こまもろうシステム」のページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/298da5d2/20261201_policies_child-safety_efforts_koseibouhou_system_04.pdf",
+    "text": "こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策（骨子）について（周知）（令和8年12月1日 こども家庭庁支援局参事官（こども性暴力防止担当）事務連絡）（PDF／345KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/fe242784/20261201_policies_child-safety_efforts_koseibouhou_system_05.pdf",
+    "text": "（別添）こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策（骨子）（PDF／1003KB）"
+   }
+  ],
+  "list_candidates": []
  }
 ]

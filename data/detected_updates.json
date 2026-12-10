@@ -58,5 +58,59 @@
    }
   ],
   "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-10T18:45:29+09:00",
+  "target": "cfa-top",
+  "name": "こども家庭庁「こども性暴力防止法」総合ページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou#soudanshien",
+    "text": "弁護士への相談を希望する民間の中小規模事業者の皆様へ（2027年1月5日申込受付開始）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/426fc11a/20261210_policies_child-safety_efforts_koseibouhou_124.pdf",
+    "text": "こども性暴力防止法に関するQ&Aの改訂について（周知依頼）（令和8年12月10日 こども家庭庁支援局長通知）（PDF／106KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/cd7dbb85/20261210_policies_child-safety_efforts_koseibouhou_125.pdf",
+    "text": "こども性暴力防止法に関する弁護士への相談支援について（周知依頼）（令和8年12月10日 こども家庭庁支援局長通知）（PDF／196KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/77b0f217/20261210_policies_child-safety_efforts_koseibouhou_126.pdf",
+    "text": "（別添1）調査及び防止措置について（PDF／8.7MB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/8388df38/20261210_policies_child-safety_efforts_koseibouhou_127.pdf",
+    "text": "（別添2）弁護士への相談について（リーフレット）（PDF／1.1MB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/ac918d9f/20261210_policies_child-safety_efforts_koseibouhou_128.pdf",
+    "text": "（別添3）こども性暴力防止法事業者支援事業（弁護士による相談支援）について（PDF／1.4MB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/3b784bc1/20261210_policies_child-safety_efforts_koseibouhou_129.pdf",
+    "text": "こちらのQ&A（PDF／1MB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/lawyer",
+    "text": ""
+   }
+  ],
+  "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-10T18:45:29+09:00",
+  "target": "cfa-system",
+  "name": "こども家庭庁「こまもろうシステム」のページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system",
+  "new_links": [
+   {
+    "href": "https://youtube.com/live/f8cZVUe6zYo",
+    "text": "https://youtube.com/live/f8cZVUe6zYo"
+   }
+  ],
+  "list_candidates": []
  }
 ]

@@ -112,5 +112,30 @@
    }
   ],
   "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-11T19:56:10+09:00",
+  "target": "cfa-system",
+  "name": "こども家庭庁「こまもろうシステム」のページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/db5d6ff6/20261210_policies_child-safety_efforts_koseibouhou_system_06.pdf",
+    "text": "こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策（骨子）（令和8年12月10日時点版）（令和8年12月10日 第15回こども性暴力防止法施行準備検討会資料）（PDF／1.3MB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/8b57df93/20261210_policies_child-safety_efforts_koseibouhou_system_07.pdf",
+    "text": "こども性暴力防止法施行ガイドラインの当面の適用について ～代替運用を前提としたガイドラインの策定に向けた整理～（令和8年12月10日 第15回こども性暴力防止法施行準備検討会資料）（PDF／456KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/3e331547/20261210_policies_child-safety_efforts_koseibouhou_system_08.pdf",
+    "text": "こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策（骨子）及びこども性暴力防止法施行ガイドラインの当面の適用について（周知）（令和8年12月10日 こども家庭庁支援局参事官（こども性暴力防止担当）事務連絡）（PDF／344KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/e3b307e2/20261210_policies_child-safety_efforts_koseibouhou_system_09.pdf",
+    "text": "こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策等に関する自治体及び関係事業者向け説明会の開催について（周知）（令和8年12月9日 こども家庭庁支援局参事官（こども性暴力防止担当）事務連絡）（PDF／353KB）"
+   }
+  ],
+  "list_candidates": []
  }
 ]

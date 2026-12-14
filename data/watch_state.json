@@ -2,7 +2,7 @@
  "cfa-system": {
   "fail_count": 0,
   "hash": "21034ce9f0a1bf2498dba44fd5b2e3473bcf730df42e51d275502ae34405a6d1",
-  "last_checked": "2026-12-13T18:08:50+09:00",
+  "last_checked": "2026-12-14T18:33:13+09:00",
   "length": 1365,
   "links": {
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/298da5d2/20261201_policies_child-safety_efforts_koseibouhou_system_04.pdf": "こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策（骨子）について（周知）（令和8年12月1日 こども家庭庁支援局参事官（こども性暴力防止担当）事務連絡）（PDF／345KB）",
@@ -25,7 +25,7 @@
  "cfa-top": {
   "fail_count": 0,
   "hash": "aa828f1c5c18602468a56d4c0d1428c96ff1b809595299308e7bd99187fa5bd7",
-  "last_checked": "2026-12-13T18:08:50+09:00",
+  "last_checked": "2026-12-14T18:33:13+09:00",
   "length": 7309,
   "links": {
    "https://comamorou-kouhou.cfa.go.jp": "こども性暴力防止法特設サイト「こまもろうナビ」",
@@ -145,7 +145,7 @@
  "navi-family": {
   "fail_count": 0,
   "hash": "b69bd92335db368188b631796c89a85f1f270c485a64900c31e57745b774bf6b",
-  "last_checked": "2026-12-13T18:08:50+09:00",
+  "last_checked": "2026-12-14T18:33:13+09:00",
   "length": 2924,
   "links": {
    "https://comamorou-kouhou.cfa.go.jp/": "ホーム",
@@ -155,9 +155,9 @@
  },
  "navi-top": {
   "fail_count": 0,
-  "hash": "b0c24ac445503248e3158919211a9315ce7c343f7cda15080ce91577960184bb",
-  "last_checked": "2026-12-13T18:08:50+09:00",
-  "length": 1218,
+  "hash": "a7141445d5d1fbacb9c18c5a605f84d55e426637112eef0b0a42b6dbb230a634",
+  "last_checked": "2026-12-14T18:33:13+09:00",
+  "length": 1301,
   "links": {
    "https://comamorou-kouhou.cfa.go.jp/about/": "詳しくはこちら（こども性暴力防止法とは）",
    "https://comamorou-kouhou.cfa.go.jp/business/": "詳細を見る（事業者・従事者のみなさん）",
@@ -167,7 +167,8 @@
    "https://comamorou-kouhou.cfa.go.jp/supporters/": "一覧を見る",
    "https://comamorou-kouhou.cfa.go.jp/supporters/%e3%81%93%e3%81%a9%e3%82%82%e3%81%ae%e5%a3%b0%e3%82%92%e3%80%81%e8%81%b4%e3%81%8f%e3%81%a0%e3%81%91%e3%81%a7%e7%b5%82%e3%82%8f%e3%82%89%e3%81%9b%e3%81%aa%e3%81%84%e3%80%82/": "こどもの声を、聴くだけで終わらせない。",
    "https://comamorou-kouhou.cfa.go.jp/supporters/%e3%81%93%e3%81%a9%e3%82%82%e3%81%b8%e3%81%ae%e6%80%a7%e6%9a%b4%e5%8a%9b%e3%81%abno%e3%82%92/": "こどもへの性暴力にNOを",
-   "https://comamorou-kouhou.cfa.go.jp/supporters/%e3%81%a4%e3%81%b0%e4%b9%9d%e9%83%8e%e3%81%a8%e3%81%a4%e3%81%b0%e3%81%bf%e3%81%8b%e3%82%89%e3%81%ae%e5%bf%9c%e6%8f%b4%e3%83%a1%e3%83%83%e3%82%bb%e3%83%bc%e3%82%b8/": "つば九郎とつばみからの応援メッセージ"
+   "https://comamorou-kouhou.cfa.go.jp/supporters/%e3%81%a4%e3%81%b0%e4%b9%9d%e9%83%8e%e3%81%a8%e3%81%a4%e3%81%b0%e3%81%bf%e3%81%8b%e3%82%89%e3%81%ae%e5%bf%9c%e6%8f%b4%e3%83%a1%e3%83%83%e3%82%bb%e3%83%bc%e3%82%b8/": "つば九郎とつばみからの応援メッセージ",
+   "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system": "こども性暴力防止法関連システムを当面運用しないことに伴う代替方策等について（新しいタブで開きます）"
   }
  }
 }

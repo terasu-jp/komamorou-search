@@ -137,5 +137,18 @@
    }
   ],
   "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-14T18:33:13+09:00",
+  "target": "navi-top",
+  "name": "特設サイト「こまもろうナビ」トップ",
+  "url": "https://comamorou-kouhou.cfa.go.jp/",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system",
+    "text": "こども性暴力防止法関連システムを当面運用しないことに伴う代替方策等について（新しいタブで開きます）"
+   }
+  ],
+  "list_candidates": []
  }
 ]

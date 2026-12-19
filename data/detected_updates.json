@@ -150,5 +150,22 @@
    }
   ],
   "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-19T09:36:42+09:00",
+  "target": "cfa-top",
+  "name": "こども家庭庁「こども性暴力防止法」総合ページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/ad11ee6b/20261218_policies_child-safety_efforts_koseibouhou_130.pdf",
+    "text": "こども性暴力防止法に関するQ&Aの改訂について（周知依頼）（令和8年12月18日 こども家庭庁支援局長通知）（PDF／107KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/3f15dc37/20261218_policies_child-safety_efforts_koseibouhou_131.pdf",
+    "text": "こちらのQ&A（PDF／2.1MB）"
+   }
+  ],
+  "list_candidates": []
  }
 ]

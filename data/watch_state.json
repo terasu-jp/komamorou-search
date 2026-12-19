@@ -2,7 +2,7 @@
  "cfa-system": {
   "fail_count": 0,
   "hash": "21034ce9f0a1bf2498dba44fd5b2e3473bcf730df42e51d275502ae34405a6d1",
-  "last_checked": "2026-12-18T09:42:42+09:00",
+  "last_checked": "2026-12-19T09:36:42+09:00",
   "length": 1365,
   "links": {
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/298da5d2/20261201_policies_child-safety_efforts_koseibouhou_system_04.pdf": "こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策（骨子）について（周知）（令和8年12月1日 こども家庭庁支援局参事官（こども性暴力防止担当）事務連絡）（PDF／345KB）",
@@ -24,9 +24,9 @@
  },
  "cfa-top": {
   "fail_count": 0,
-  "hash": "aa828f1c5c18602468a56d4c0d1428c96ff1b809595299308e7bd99187fa5bd7",
-  "last_checked": "2026-12-18T09:42:42+09:00",
-  "length": 7309,
+  "hash": "e4bbb8a900d8a5cdaea66cfcac8b86a13184b967263616729839fc6b3d3d42fe",
+  "last_checked": "2026-12-19T09:36:42+09:00",
+  "length": 7376,
   "links": {
    "https://comamorou-kouhou.cfa.go.jp": "こども性暴力防止法特設サイト「こまもろうナビ」",
    "https://kodomo-gov.note.jp/n/n8aa2d61e2337": "こども家庭庁公式note",
@@ -51,9 +51,9 @@
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/38a745ea/20250415_policies_child-safety_efforts_koseibouhou_02.pdf": "概要・参考資料（PDF／1.8MB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/3a45a289/20260929_policies_child-safety_efforts_koseibouhou_98.pdf": "（別添2）情報セキュリティの専門家（情報処理安全確保支援士）への相談について （リーフレット）（PDF／759KB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/3b38dcf6/20260903_policies_child-safety_efforts_koseibouhou_83.xlsx": "（別紙）対象従事者のリストイメージ（Excel／11KB）",
-   "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/3b784bc1/20261210_policies_child-safety_efforts_koseibouhou_129.pdf": "こちらのQ&A（PDF／1MB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/3cee4f5f/20260402_policies_child-safety_efforts_koseibouhou_47.pdf": "「学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律」の施行を見据えた実習に関する大学等の対応等に関する留意事項について（依頼）（令和8年3月26日 こども家庭庁支援局長・成育局長・文部科学省初等中等教育局長・高等教育局長通知）（PDF／668KB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/3e5497ff/20261021_policies_child-safety_efforts_koseibouhou_104.pdf": "【弁護士向け】こども性暴力防止法に関する解説動画・資料のご案内（PDF／228KB）",
+   "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/3f15dc37/20261218_policies_child-safety_efforts_koseibouhou_131.pdf": "こちらのQ&A（PDF／2.1MB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/41ca9e95/20260422_policies_child-safety_efforts_koseibouhou_51.pdf": "こども性暴力防止法に関する研修教材及び解説動画・資料並びに報告・対応ルール及び保護者・児童等向け周知用資料のひな型について（周知依頼）（令和８年４月21日 こども家庭庁支援局長通知）（PDF／1.24MB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/426fc11a/20261210_policies_child-safety_efforts_koseibouhou_124.pdf": "こども性暴力防止法に関するQ&Aの改訂について（周知依頼）（令和8年12月10日 こども家庭庁支援局長通知）（PDF／106KB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/45596db9/20261127_policies_child-safety_efforts_koseibouhou_116.docx": "【別紙10】 情報管理規程ひな型③（記録保存あり）（Word／100KB）",
@@ -87,6 +87,7 @@
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/a0721197/20251225_policies_child-safety_efforts_koseibouhou_16.pdf": "条文（PDF）（PDF／51KB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/a0f1b1c4/20260903_policies_child-safety_efforts_koseibouhou_81.pdf": "（別添）こども性暴力防止法施行ガイドラインの改訂について（PDF／931KB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/ac918d9f/20261210_policies_child-safety_efforts_koseibouhou_128.pdf": "（別添3）こども性暴力防止法事業者支援事業（弁護士による相談支援）について（PDF／1.4MB）",
+   "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/ad11ee6b/20261218_policies_child-safety_efforts_koseibouhou_130.pdf": "こども性暴力防止法に関するQ&Aの改訂について（周知依頼）（令和8年12月18日 こども家庭庁支援局長通知）（PDF／107KB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/af228016/20261112_policies_child-safety_efforts_koseibouhou_112.pdf": "義務事業者用準備ガイド（PDF／2.3MB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/b760a779/20251225_policies_child-safety_efforts_koseibouhou_22.pdf": "「学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律」の施行を見据えた令和 8 年度以降に入学する学生への対応等に関する留意事項について（依頼）（令和7年11月4日 こども家庭庁支援局長・成育局長・文部科学省初等中等教育局長通知）（PDF／1MB）",
    "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/bd07a5a4/20260901_policies_child-safety_efforts_koseibouhou_74.docx": "【別紙3】 募集要項・求人票参考例（Word／51KB）",
@@ -145,7 +146,7 @@
  "navi-family": {
   "fail_count": 0,
   "hash": "b69bd92335db368188b631796c89a85f1f270c485a64900c31e57745b774bf6b",
-  "last_checked": "2026-12-18T09:42:42+09:00",
+  "last_checked": "2026-12-19T09:36:42+09:00",
   "length": 2924,
   "links": {
    "https://comamorou-kouhou.cfa.go.jp/": "ホーム",
@@ -156,7 +157,7 @@
  "navi-top": {
   "fail_count": 0,
   "hash": "a7141445d5d1fbacb9c18c5a605f84d55e426637112eef0b0a42b6dbb230a634",
-  "last_checked": "2026-12-18T09:42:42+09:00",
+  "last_checked": "2026-12-19T09:36:42+09:00",
   "length": 1301,
   "links": {
    "https://comamorou-kouhou.cfa.go.jp/about/": "詳しくはこちら（こども性暴力防止法とは）",

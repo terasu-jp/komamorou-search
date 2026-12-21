@@ -114,6 +114,18 @@ class Site:
                 '公表され次第、このサイトに掲載します。'
                 f'<a href="{self.url("/status/")}">最新状況を見る</a></div>')
 
+    def related_sites_html(self):
+        sites = self.cfg.get("related_sites") or []
+        if not sites:
+            return ""
+        items = "".join(
+            f'<li><a href="{esc(s["url"])}">{esc(s["name"])}</a>'
+            + (f'<br><span class="related-desc">{esc(s["desc"])}</span>' if s.get("desc") else "")
+            + "</li>"
+            for s in sites
+        )
+        return f'<section class="related-sites" aria-labelledby="related-sites-h"><h2 id="related-sites-h">関連サイト</h2><ul>{items}</ul></section>'
+
     def breadcrumb(self, crumbs):
         items = [("ホーム", "/")] + crumbs
         htmls, ld = [], []
@@ -179,6 +191,7 @@ class Site:
 </main>
 <footer class="site-footer">
 <div class="wrap">
+{self.related_sites_html()}
 <p>当サイトは民間が運営する非公式のサイトで、こども家庭庁など国の機関とは関係ありません。当サイト自身は認定事業者ではなく、こまもろうマークの画像は使用していません。正確な情報は<a href="https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou" rel="noopener">こども家庭庁のウェブサイト</a>でご確認ください。</p>
 <p>出典：こども家庭庁ウェブサイト、e-Gov法令検索。掲載内容は{esc(cfg['operator'])}が編集・加工したものです。</p>
 <p>{checked_html}<a href="{self.url('/about/')}">このサイトについて</a>｜<a href="{self.url('/sitemap/')}">サイトマップ</a></p>

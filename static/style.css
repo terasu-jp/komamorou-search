@@ -66,3 +66,8 @@ details{background:var(--card);border:1px solid var(--line);border-radius:10px;p
 summary{font-weight:700;cursor:pointer;line-height:1.6}
 summary::before{content:"Q. ";color:var(--accent)}
 details p{margin:.5em 0 .2em}
+.related-sites{margin:0 0 14px;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+.related-sites h2{font-size:.85rem;margin:0 0 .4em;color:var(--fg,inherit)}
+.related-sites ul{margin:0;padding-left:1.2em}
+.related-sites li{margin:.3em 0}
+.related-desc{font-size:.75rem}

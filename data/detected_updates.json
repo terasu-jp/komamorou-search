@@ -175,5 +175,120 @@
   "url": "https://comamorou-kouhou.cfa.go.jp/family/",
   "new_links": [],
   "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-23T10:27:07+09:00",
+  "target": "cfa-top",
+  "name": "こども家庭庁「こども性暴力防止法」総合ページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system#guideline",
+    "text": "こちら"
+   }
+  ],
+  "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-23T10:27:07+09:00",
+  "target": "cfa-system",
+  "name": "こども家庭庁「こまもろうシステム」のページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system/information-session",
+    "text": "こちら"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/c087cc41/20261222_policies_child-safety_efforts_koseibouhou_system_40.pdf",
+    "text": "こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策（骨子）（令和8年12月22日時点版）（PDF／1.9MB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/3a752269/20261222_policies_child-safety_efforts_koseibouhou_system_41.pdf",
+    "text": "代替運用を前提としたこども性暴力防止法施行ガイドライン（令和8年12月22日策定）（PDF／11.7MB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/0ebd6d04/20261222_policies_child-safety_efforts_koseibouhou_system_09.docx",
+    "text": "【別紙1】児童対象性暴力等対処規程（ひな型）（Word／70KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/6c43887e/20261222_policies_child-safety_efforts_koseibouhou_system_10.docx",
+    "text": "【別紙2】意向確認書面作成例（Word／172KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/86cb358b/20261222_policies_child-safety_efforts_koseibouhou_system_11.docx",
+    "text": "【別紙3】募集要項・求人票参考例（Word／52KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/f6db3910/20261222_policies_child-safety_efforts_koseibouhou_system_12.docx",
+    "text": "【別紙4】誓約書・内定通知書参考例（Word／44KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/15d312c4/20261222_policies_child-safety_efforts_koseibouhou_system_13.docx",
+    "text": "【別紙5】就業規則参考例（Word／65KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/c8208bb2/20261222_policies_child-safety_efforts_koseibouhou_system_14.xlsx",
+    "text": "【別紙6】様式案（取扱記録）（Excel／88KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/b1aa8baa/20261222_policies_child-safety_efforts_koseibouhou_system_15.docx",
+    "text": "【別紙8】情報管理規程ひな型①（責任者1名記録保存なし）（Word／82KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/28348c1d/20261222_policies_child-safety_efforts_koseibouhou_system_16.docx",
+    "text": "【別紙9】情報管理規程ひな型②（記録保存なし）（Word／95KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/d05dc63d/20261222_policies_child-safety_efforts_koseibouhou_system_17.docx",
+    "text": "【別紙10】情報管理規程ひな型③（記録保存あり）（Word／100KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/442fbab7/20261222_policies_child-safety_efforts_koseibouhou_system_18.docx",
+    "text": "【別紙11】本人通知の整理表（Word／26KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/4b8449f6/20261222_policies_child-safety_efforts_koseibouhou_system_19.xlsx",
+    "text": "【別紙12】犯罪事実確認書取扱記録（受領・廃棄）（Excel／27KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/f47cfc4a/20261222_policies_child-safety_efforts_koseibouhou_system_34.xlsx",
+    "text": "【別紙13】犯罪事実確認書取扱記録（利用）（Excel／25KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/3e5689b9/20261222_policies_child-safety_efforts_koseibouhou_system_21.docx",
+    "text": "【別紙14】情報管理規程ひな型④（紙のみ1人）（Word／83KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/f980beb5/20261222_policies_child-safety_efforts_koseibouhou_system_22.docx",
+    "text": "【別紙15】情報管理規程ひな型⑤（紙のみ複数）（Word／92KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/f14d197b/20261222_policies_child-safety_efforts_koseibouhou_system_23.docx",
+    "text": "【別紙16】情報管理規程ひな型⑥（記録あり複数）（Word／101KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/9ff8002f/20261222_policies_child-safety_efforts_koseibouhou_system_38.pdf",
+    "text": "（参考）既存のガイドラインからの変更点（PDF／11MB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/d129bea0/20261222_policies_child-safety_efforts_koseibouhou_system_24.pdf",
+    "text": "当面の犯罪事実確認の申請について（PDF／1.2MB）"
+   }
+  ],
+  "list_candidates": [
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/c8208bb2/20261222_policies_child-safety_efforts_koseibouhou_system_14.xlsx",
+    "text": "【別紙6】様式案（取扱記録）（Excel／88KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/4b8449f6/20261222_policies_child-safety_efforts_koseibouhou_system_19.xlsx",
+    "text": "【別紙12】犯罪事実確認書取扱記録（受領・廃棄）（Excel／27KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/f47cfc4a/20261222_policies_child-safety_efforts_koseibouhou_system_34.xlsx",
+    "text": "【別紙13】犯罪事実確認書取扱記録（利用）（Excel／25KB）"
+   }
+  ]
  }
 ]

@@ -401,5 +401,55 @@
    }
   ],
   "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-26T10:15:57+09:00",
+  "target": "cfa-top",
+  "name": "こども家庭庁「こども性暴力防止法」総合ページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/637a232b",
+    "text": "こども性暴力防止法の施行を迎えるにあたって（令和8年12月25日大臣発言）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/6b45d767/20261225_policies_child-safety_efforts_koseibouhou_135.pdf",
+    "text": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行令第2条第2項及び附則第3項の規定に基づく公示及び印紙をもつてする歳入金納付に関する法律第1条ただし書の規定に基づき、印紙をもって納付することができる手数料の告示について（通知）（令和8年12月24日 こども家庭庁支援局長通知）（PDF／332KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/b55ba3d1/20261225_policies_child-safety_efforts_koseibouhou_136.pdf",
+    "text": "（別添1）対象条例告示（PDF／76KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80127231-8582-476e-a6e7-9347e725ed96/77fd62e1/20261225_policies_child-safety_efforts_koseibouhou_137.pdf",
+    "text": "（別添2）印紙納付告示（PDF／36KB）"
+   },
+   {
+    "href": "https://forms.cloud.microsoft/r/QpXW2jv81F",
+    "text": "こちらのフォーム"
+   }
+  ],
+  "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-26T10:15:57+09:00",
+  "target": "cfa-system",
+  "name": "こども家庭庁「こまもろうシステム」のページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/1f0845de/20261225_policies_child-safety_efforts_koseibouhou_system_60.zip",
+    "text": "犯罪事実確認書交付申請様式（ZIP／3.1MB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/dbd86993/20261225_policies_child-safety_efforts_koseibouhou_system_59.zip",
+    "text": "【別紙13】犯罪事実確認書取扱記録（利用）（ZIP／33KB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/71b98d1f/20261225_policies_child-safety_efforts_koseibouhou_system_58.pdf",
+    "text": "（別添9）こども性暴力防止法に関する日本行政書士会連合会との連携協定の締結について（PDF／450KB）"
+   }
+  ],
+  "list_candidates": []
  }
 ]

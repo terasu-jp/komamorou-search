@@ -451,5 +451,35 @@
    }
   ],
   "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-29T12:44:40+09:00",
+  "target": "cfa-top",
+  "name": "こども家庭庁「こども性暴力防止法」総合ページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/other",
+    "text": "その他"
+   }
+  ],
+  "list_candidates": []
+ },
+ {
+  "detected_at": "2026-12-29T12:44:40+09:00",
+  "target": "cfa-system",
+  "name": "こども家庭庁「こまもろうシステム」のページ",
+  "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system",
+  "new_links": [
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/d0d9cb6e/20261228_policies_child-safety_efforts_koseibouhou_system_62.pdf",
+    "text": "こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策（骨子）（令和8年12月22日時点版）（PDF／1.5MB）"
+   },
+   {
+    "href": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/4f4713c0-6de4-417c-a2aa-59a33ff8bdf6/2cfa37d9/20261228_policies_child-safety_efforts_koseibouhou_system_61.pdf",
+    "text": "書面を郵送する方法（紙運用）によりこども性暴力防止法に基づく犯罪事実確認書の交付申請を行う場合の様式について（周知）（令和8年12月25日 こども家庭庁支援局参事官（こども性暴力防止担当）事務連絡）（PDF／1.0MB）"
+   }
+  ],
+  "list_candidates": []
  }
 ]
